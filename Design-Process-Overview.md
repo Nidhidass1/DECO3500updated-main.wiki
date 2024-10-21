@@ -153,6 +153,6 @@ Aigner, C. (2023). BreathIn – A Serious Game to Support Patients with Smoking 
 
 Evans, C. (2024). The Power of Streaks: Use them to maintain and build consistent habits from https://clareevans.co.uk/the-power-of-streaks-use-them-to-maintain-and-build-consistent-habits/
 
-Interview ID  202435001 - https://github.com/Nidhidass1/DECO3500-HEALING/wiki 
+Interview ID  202435001 - https://github.com/Nidhidass1/DECO3500updated-main/wiki/Documentation
 
-Interview ID 202435002 - https://github.com/Nidhidass1/DECO3500-HEALING/wiki
+Interview ID 202435002 - https://github.com/Nidhidass1/DECO3500updated-main/wiki/Documentation
