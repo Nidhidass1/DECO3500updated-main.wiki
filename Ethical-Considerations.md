@@ -80,3 +80,5 @@ smoking cessation itself makes our designs more controversial than others. There
 aspects of ethical considerations must be thoroughly addressed before releasing the product 
 to the public. We are committed to ensuring that our product adheres to high standards of 
 privacy protection, user autonomy, and overall user experience in every iteration.
+
+![image](https://github.com/user-attachments/assets/66f17479-8d05-41de-b36e-aa66d298c05d)
